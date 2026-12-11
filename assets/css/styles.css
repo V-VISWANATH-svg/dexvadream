@@ -3529,13 +3529,29 @@ main.legal-page .card-box a {
 }
 
 @media (max-width: 1024px) {
-  :root { --nav-h: 76px; }
-  .nav-inner { grid-template-columns: 1fr auto 1fr; }
-  .brand-link { grid-column: 2; justify-self: center; }
-  .nav-actions { grid-column: 3; justify-self: end; }
-  .nav-actions .btn-gold { display: none; }
-  .nav-links { display: none; }
-  .mobile-toggle { display: inline-flex; }
+  :root { --nav-h: 120px; }
+  .site-header { height: auto; padding: 10px 0 8px; }
+  .nav-inner {
+    grid-template-columns: auto 1fr;
+    grid-template-rows: auto auto;
+    gap: 8px 12px;
+  }
+  .nav-inner .brand-link { grid-column: 1; grid-row: 1; justify-self: start; }
+  .nav-actions { grid-column: 2; grid-row: 1; justify-self: end; }
+  .nav-actions .btn-gold { display: inline-flex; padding: 8px 14px; font-size: 0.82rem; }
+  .nav-links {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 14px;
+    padding-top: 8px;
+    border-top: 1px solid rgba(250, 246, 237, 0.08);
+  }
+  .nav-links a { font-size: 0.88rem; padding: 4px 2px; }
+  .mobile-toggle { display: none; }
+  .mobile-drawer { display: none !important; }
   .about-grid, .contact-grid, .grid-2 { grid-template-columns: 1fr; }
   .pricing-grid, .grid-3 { grid-template-columns: 1fr 1fr; }
   .industries-grid { grid-template-columns: repeat(2, 1fr); }
@@ -3573,7 +3589,7 @@ main.legal-page .card-box a {
   .contact { grid-template-columns: 1fr; gap: 40px; padding-bottom: 64px; }
   .contact-form { padding: 32px 24px 26px; }
   .footer-bottom { grid-template-columns: 1fr; grid-template-areas: "brand" "nav" "legal" "social" "address"; justify-items: center; text-align: center; }
-  .footer-brand, .footer-legal-links, .socials { justify-self: center; }
+  .footer-brand, .footer-legal-links, .socials { justify-self: center; grid-column: 1; }
   .footer-legal-links { flex-direction: row; gap: 0 26px; align-items: center; }
   /* About Us mobile */
   .two-col { display: block; }
@@ -3612,8 +3628,10 @@ main.legal-page .card-box a {
 }
 
 @media (max-width: 680px) {
-  :root { --nav-h: 70px; }
-  .brand-logo { height: 36px; }
+  :root { --nav-h: 112px; }
+  .brand-logo { height: 34px; }
+  .nav-links { gap: 4px 12px; }
+  .nav-links a { font-size: 0.8rem; }
   .dd-glass-tile { opacity: 0.45; transform: scale(0.75); }
   .section { padding: 56px 0; }
   .section-title .gold,
@@ -3629,7 +3647,7 @@ main.legal-page .card-box a {
     overflow-wrap: break-word;
     word-break: break-word;
   }
-  .nav-actions .btn-gold { display: none; }
+  .nav-actions .btn-gold { display: inline-flex; padding: 7px 12px; font-size: 0.78rem; }
   .intro-copy p, .intro-slogan, .intro h2, .approach h2, .approach .section-lead, .clients h2, .faq h2, .reviews h2, .footer h2, .page-sec h2 { text-align: center; }
   .studio-media-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
   .blog-grid { grid-template-columns: 1fr; gap: 16px; }
