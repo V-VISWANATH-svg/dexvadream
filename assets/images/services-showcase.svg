@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" fill="none">
+  <rect width="900" height="520" rx="20" fill="#141414"/>
+  <!-- Laptop Mockup -->
+  <rect x="110" y="80" width="540" height="330" rx="18" fill="#1a1a22" stroke="rgba(245,184,28,0.45)" stroke-width="2"/>
+  <rect x="135" y="105" width="490" height="280" rx="10" fill="#0b0b0d"/>
+  <rect x="160" y="130" width="160" height="18" rx="9" fill="#e2ac00"/>
+  <rect x="160" y="168" width="220" height="110" rx="12" fill="#1c1c1c" stroke="rgba(255,255,255,0.1)"/>
+  <rect x="395" y="168" width="205" height="110" rx="12" fill="#1c1c1c" stroke="rgba(255,255,255,0.1)"/>
+  <rect x="160" y="294" width="440" height="68" rx="12" fill="rgba(245,184,28,0.12)" stroke="#e2ac00"/>
+  <text x="184" y="335" fill="#e2ac00" font-family="sans-serif" font-size="18" font-weight="700">Web &middot; Software &middot; E-Commerce (40+ SKUs)</text>
+  <rect x="65" y="410" width="630" height="18" rx="9" fill="#2c2c36"/>
+  <!-- Phone Mockup -->
+  <rect x="610" y="135" width="190" height="320" rx="26" fill="#1a1a22" stroke="#e2ac00" stroke-width="2"/>
+  <rect x="626" y="162" width="158" height="266" rx="16" fill="#0b0b0d"/>
+  <circle cx="705" cy="245" r="34" fill="rgba(245,184,28,0.18)" stroke="#e2ac00" stroke-width="2"/>
+  <polygon points="697,232 720,245 697,258" fill="#e2ac00"/>
+  <text x="646" y="325" fill="#fff" font-family="sans-serif" font-size="14" font-weight="700">Social &amp; Reels</text>
+  <text x="646" y="348" fill="#d8d4cc" font-family="sans-serif" font-size="12">Meta &amp; Google Ads</text>
+</svg>

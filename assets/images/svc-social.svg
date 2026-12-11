@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#141414"/>
+  <radialGradient id="scG" cx="65%" cy="40%" r="55%"><stop offset="0%" stop-color="#e2ac00" stop-opacity="0.18"/><stop offset="100%" stop-color="#141414" stop-opacity="0"/></radialGradient>
+  <rect width="800" height="500" fill="url(#scG)"/>
+  <!-- Phone Feed Card -->
+  <rect x="130" y="52" width="230" height="396" rx="28" fill="#1c1c1c" stroke="#e2ac00" stroke-width="2"/>
+  <rect x="148" y="78" width="194" height="344" rx="16" fill="#0c0c0d"/>
+  <circle cx="245" cy="184" r="42" fill="rgba(226,172,0,0.14)" stroke="#e2ac00" stroke-width="2"/>
+  <polygon points="236,168 264,184 236,200" fill="#e2ac00"/>
+  <rect x="172" y="254" width="146" height="12" rx="6" fill="#faf6ed"/>
+  <rect x="172" y="278" width="110" height="9" rx="4.5" fill="rgba(255,255,255,0.22)"/>
+  <rect x="172" y="340" width="146" height="40" rx="20" fill="#e2ac00"/>
+  <!-- Content Calendar Grid -->
+  <rect x="405" y="74" width="285" height="352" rx="18" fill="#1c1c1c" stroke="rgba(250,246,237,0.14)"/>
+  <text x="430" y="114" fill="#e2ac00" font-family="sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">CONTENT CALENDAR</text>
+  <g fill="#121216" stroke="rgba(250,246,237,0.1)">
+    <rect x="430" y="136" width="70" height="70" rx="10"/><rect x="512" y="136" width="70" height="70" rx="10"/><rect x="594" y="136" width="70" height="70" rx="10"/>
+    <rect x="430" y="218" width="70" height="70" rx="10" stroke="#e2ac00"/><rect x="512" y="218" width="70" height="70" rx="10"/><rect x="594" y="218" width="70" height="70" rx="10" stroke="#e2ac00"/>
+    <rect x="430" y="300" width="70" height="70" rx="10"/><rect x="512" y="300" width="70" height="70" rx="10" stroke="#e2ac00"/><rect x="594" y="300" width="70" height="70" rx="10"/>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" fill="none">
+  <rect width="480" height="600" fill="#141414"/>
+  <radialGradient id="st45" cx="50%" cy="42%" r="55%">
+    <stop offset="0%" stop-color="#e2ac00" stop-opacity="0.16"/>
+    <stop offset="100%" stop-color="#141414" stop-opacity="0"/>
+  </radialGradient>
+  <rect width="480" height="600" fill="url(#st45)"/>
+  <rect x="28" y="28" width="424" height="544" rx="12" stroke="rgba(233,186,75,0.25)" stroke-width="1.5" stroke-dasharray="8 8"/>
+  <rect x="130" y="185" width="220" height="34" rx="17" fill="rgba(226,172,0,0.12)" stroke="rgba(226,172,0,0.4)"/>
+  <text x="240" y="207" text-anchor="middle" fill="#e2ac00" font-family="Inter Tight, sans-serif" font-size="12" font-weight="600" letter-spacing="1.5">STUDIO PHOTO &#183; 4:5</text>
+  <circle cx="240" cy="285" r="36" fill="#1c1c1c" stroke="rgba(226,172,0,0.45)" stroke-width="2"/>
+  <circle cx="240" cy="285" r="14" stroke="#e2ac00" stroke-width="2"/>
+  <text x="240" y="362" text-anchor="middle" fill="#faf6ed" font-family="Inter Tight, sans-serif" font-size="17" font-weight="600">4:5 Photography Placeholder</text>
+  <text x="240" y="390" text-anchor="middle" fill="#a5a29c" font-family="Inter Tight, sans-serif" font-size="13">Replace with your studio shoot photo</text>
+</svg>

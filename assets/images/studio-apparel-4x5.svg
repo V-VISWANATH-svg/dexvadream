@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" fill="none">
+  <rect width="480" height="600" fill="#141414"/>
+  <radialGradient id="sa45" cx="50%" cy="45%" r="55%"><stop offset="0%" stop-color="#e2ac00" stop-opacity="0.22"/><stop offset="100%" stop-color="#141414" stop-opacity="0"/></radialGradient>
+  <rect width="480" height="600" fill="url(#sa45)"/>
+  <rect x="84" y="88" width="312" height="400" rx="18" fill="#1c1c1c" stroke="rgba(226,172,0,0.35)" stroke-width="2"/>
+  <path d="M180 180 L240 150 L300 180 L282 230 L282 370 L198 370 L198 230 Z" fill="#121216" stroke="#e2ac00" stroke-width="2.5"/>
+  <line x1="240" y1="150" x2="240" y2="120" stroke="#faf6ed" stroke-width="2.5"/>
+  <text x="240" y="445" text-anchor="middle" fill="#faf6ed" font-family="sans-serif" font-size="15" font-weight="700">APPAREL &amp; LOOKBOOK</text>
+</svg>

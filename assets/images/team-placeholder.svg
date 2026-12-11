@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" fill="none">
+  <rect width="900" height="600" fill="#1c1c1c"/>
+  <radialGradient id="tpGlow" cx="50%" cy="45%" r="55%">
+    <stop offset="0%" stop-color="#e2ac00" stop-opacity="0.14"/>
+    <stop offset="100%" stop-color="#1c1c1c" stop-opacity="0"/>
+  </radialGradient>
+  <rect width="900" height="600" fill="url(#tpGlow)"/>
+  <!-- Subtle Team Silhouettes -->
+  <g stroke="rgba(226,172,0,0.4)" stroke-width="2" fill="#141414">
+    <circle cx="250" cy="255" r="34"/><path d="M195 365 C195 315 305 315 305 365"/>
+    <circle cx="650" cy="255" r="34"/><path d="M595 365 C595 315 705 315 705 365"/>
+    <circle cx="350" cy="240" r="38"/><path d="M290 365 C290 308 410 308 410 365"/>
+    <circle cx="550" cy="240" r="38"/><path d="M490 365 C490 308 610 308 610 365"/>
+    <circle cx="450" cy="225" r="44" stroke="#e2ac00"/><path d="M380 365 C380 298 520 298 520 365" stroke="#e2ac00"/>
+  </g>
+  <rect x="315" y="70" width="270" height="36" rx="18" fill="rgba(226,172,0,0.1)" stroke="rgba(226,172,0,0.35)"/>
+  <text x="450" y="93" text-anchor="middle" fill="#e2ac00" font-family="Inter Tight, sans-serif" font-size="13" font-weight="600" letter-spacing="1.5">TEAM PHOTO PLACEHOLDER · 3:2</text>
+  <text x="450" y="435" text-anchor="middle" fill="#faf6ed" font-family="Inter Tight, sans-serif" font-size="18" font-weight="600">Dexva Dream — ~11-Member Coimbatore Team</text>
+  <text x="450" y="465" text-anchor="middle" fill="#a5a29c" font-family="Inter Tight, sans-serif" font-size="14">Replace with your team group photo (hover reveals full color)</text>
+</svg>

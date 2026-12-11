@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" fill="none">
+  <rect width="900" height="520" rx="20" fill="#141414"/>
+  <text x="60" y="70" fill="#e2ac00" font-family="sans-serif" font-size="18" font-weight="700">11-MEMBER TECH &amp; CREATIVE SQUAD · COIMBATORE</text>
+  <!-- 3 Squad Pillars -->
+  <g transform="translate(60,115)">
+    <rect width="240" height="320" rx="18" fill="#16161d" stroke="rgba(255,255,255,0.1)"/>
+    <circle cx="120" cy="85" r="36" fill="rgba(245,184,28,0.16)" stroke="#e2ac00" stroke-width="2"/>
+    <text x="103" y="92" fill="#e2ac00" font-family="monospace" font-size="22" font-weight="700">&lt;/&gt;</text>
+    <text x="42" y="160" fill="#fff" font-family="sans-serif" font-size="18" font-weight="700">Engineering Team</text>
+    <text x="42" y="192" fill="#d8d4cc" font-family="sans-serif" font-size="13">Websites, E-Commerce,</text>
+    <text x="42" y="212" fill="#d8d4cc" font-family="sans-serif" font-size="13">Software &amp; Maintenance</text>
+  </g>
+  <g transform="translate(330,115)">
+    <rect width="240" height="320" rx="18" fill="#16161d" stroke="rgba(245,184,28,0.45)"/>
+    <circle cx="120" cy="85" r="36" fill="rgba(245,184,28,0.16)" stroke="#e2ac00" stroke-width="2"/>
+    <text x="104" y="93" fill="#e2ac00" font-family="sans-serif" font-size="22" font-weight="700">%</text>
+    <text x="46" y="160" fill="#fff" font-family="sans-serif" font-size="18" font-weight="700">Marketing Team</text>
+    <text x="46" y="192" fill="#d8d4cc" font-family="sans-serif" font-size="13">Digital Marketing, Social</text>
+    <text x="46" y="212" fill="#d8d4cc" font-family="sans-serif" font-size="13">Media &amp; Growth Ads</text>
+  </g>
+  <g transform="translate(600,115)">
+    <rect width="240" height="320" rx="18" fill="#16161d" stroke="rgba(255,255,255,0.1)"/>
+    <circle cx="120" cy="85" r="36" fill="rgba(245,184,28,0.16)" stroke="#e2ac00" stroke-width="2"/>
+    <polygon points="112,72 136,85 112,98" fill="#e2ac00"/>
+    <text x="54" y="160" fill="#fff" font-family="sans-serif" font-size="18" font-weight="700">Creative Studio</text>
+    <text x="54" y="192" fill="#d8d4cc" font-family="sans-serif" font-size="13">Graphic Design, Photo</text>
+    <text x="54" y="212" fill="#d8d4cc" font-family="sans-serif" font-size="13">&amp; Creative Video</text>
+  </g>
+</svg>

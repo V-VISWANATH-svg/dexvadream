@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" fill="none">
+  <rect width="480" height="600" fill="#141414"/>
+  <radialGradient id="sp45" cx="50%" cy="35%" r="55%"><stop offset="0%" stop-color="#e2ac00" stop-opacity="0.24"/><stop offset="100%" stop-color="#141414" stop-opacity="0"/></radialGradient>
+  <rect width="480" height="600" fill="url(#sp45)"/>
+  <circle cx="240" cy="215" r="72" fill="#1c1c1c" stroke="#e2ac00" stroke-width="2.5"/>
+  <path d="M125 460 C125 360 355 360 355 460" fill="#1c1c1c" stroke="#e2ac00" stroke-width="2.5"/>
+  <circle cx="96" cy="110" r="24" fill="rgba(226,172,0,0.12)" stroke="#e2ac00" stroke-width="1.5"/>
+  <circle cx="384" cy="110" r="24" fill="rgba(226,172,0,0.12)" stroke="#e2ac00" stroke-width="1.5"/>
+  <text x="240" y="530" text-anchor="middle" fill="#e2ac00" font-family="sans-serif" font-size="14" font-weight="700" letter-spacing="2">BRAND PORTRAITS &amp; HEADSHOTS</text>
+</svg>

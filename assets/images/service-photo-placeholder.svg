@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#1c1c1c"/>
+  <radialGradient id="spGlow" cx="82%" cy="85%" r="60%">
+    <stop offset="0%" stop-color="#e2ac00" stop-opacity="0.18"/>
+    <stop offset="100%" stop-color="#1c1c1c" stop-opacity="0"/>
+  </radialGradient>
+  <rect width="800" height="500" fill="url(#spGlow)"/>
+  <rect x="44" y="44" width="712" height="412" rx="14" stroke="rgba(233,186,75,0.25)" stroke-width="1.5" stroke-dasharray="8 8"/>
+  <rect x="275" y="138" width="250" height="36" rx="18" fill="rgba(226,172,0,0.12)" stroke="rgba(226,172,0,0.4)"/>
+  <text x="400" y="161" text-anchor="middle" fill="#e2ac00" font-family="Inter Tight, sans-serif" font-size="13" font-weight="600" letter-spacing="1.6">IMAGE PLACEHOLDER · 16:10</text>
+  <circle cx="400" cy="242" r="34" fill="#141414" stroke="rgba(226,172,0,0.45)" stroke-width="2"/>
+  <path d="M385 250 L395 236 L403 245 L410 238 L417 250 Z" fill="#e2ac00" opacity="0.85"/>
+  <text x="400" y="316" text-anchor="middle" fill="#faf6ed" font-family="Inter Tight, sans-serif" font-size="18" font-weight="600">800 &#215; 500 Service Showcase Image</text>
+  <text x="400" y="344" text-anchor="middle" fill="#a5a29c" font-family="Inter Tight, sans-serif" font-size="14">Replace with your project screenshot, poster, or studio photo</text>
+</svg>

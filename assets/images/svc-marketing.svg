@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#141414"/>
+  <radialGradient id="mkG" cx="30%" cy="70%" r="60%"><stop offset="0%" stop-color="#e2ac00" stop-opacity="0.18"/><stop offset="100%" stop-color="#141414" stop-opacity="0"/></radialGradient>
+  <rect width="800" height="500" fill="url(#mkG)"/>
+  <rect x="80" y="64" width="640" height="372" rx="18" fill="#1c1c1c" stroke="rgba(226,172,0,0.32)" stroke-width="1.5"/>
+  <text x="116" y="114" fill="#e2ac00" font-family="sans-serif" font-size="14" font-weight="700" letter-spacing="2">PERFORMANCE &amp; AD FUNNEL</text>
+  <rect x="116" y="140" width="568" height="2" fill="rgba(255,255,255,0.08)"/>
+  <polyline points="124,352 220,305 316,320 420,230 530,200 660,136" stroke="#e2ac00" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="420" cy="230" r="7" fill="#faf6ed" stroke="#e2ac00" stroke-width="3"/>
+  <circle cx="660" cy="136" r="9" fill="#faf6ed" stroke="#e2ac00" stroke-width="3.5"/>
+  <g fill="rgba(226,172,0,0.16)" stroke="rgba(226,172,0,0.35)">
+    <rect x="120" y="372" width="120" height="36" rx="18"/><rect x="260" y="372" width="120" height="36" rx="18"/><rect x="400" y="372" width="120" height="36" rx="18"/>
+  </g>
+  <text x="148" y="395" fill="#faf6ed" font-family="sans-serif" font-size="13" font-weight="600">Google Ads</text>
+  <text x="292" y="395" fill="#faf6ed" font-family="sans-serif" font-size="13" font-weight="600">Meta Ads</text>
+  <text x="430" y="395" fill="#faf6ed" font-family="sans-serif" font-size="13" font-weight="600">Lead ROI</text>
+</svg>

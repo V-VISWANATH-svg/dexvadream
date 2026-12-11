@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#141414"/>
+  <radialGradient id="st43" cx="50%" cy="45%" r="55%">
+    <stop offset="0%" stop-color="#e2ac00" stop-opacity="0.16"/>
+    <stop offset="100%" stop-color="#141414" stop-opacity="0"/>
+  </radialGradient>
+  <rect width="800" height="600" fill="url(#st43)"/>
+  <rect x="36" y="36" width="728" height="528" rx="12" stroke="rgba(233,186,75,0.25)" stroke-width="1.5" stroke-dasharray="8 8"/>
+  <rect x="290" y="180" width="220" height="34" rx="17" fill="rgba(226,172,0,0.12)" stroke="rgba(226,172,0,0.4)"/>
+  <text x="400" y="202" text-anchor="middle" fill="#e2ac00" font-family="Inter Tight, sans-serif" font-size="12" font-weight="600" letter-spacing="1.5">STUDIO VIDEO &#183; 4:3</text>
+  <circle cx="400" cy="285" r="38" fill="#1c1c1c" stroke="rgba(226,172,0,0.45)" stroke-width="2"/>
+  <polygon points="392,270 418,285 392,300" fill="#e2ac00"/>
+  <text x="400" y="364" text-anchor="middle" fill="#faf6ed" font-family="Inter Tight, sans-serif" font-size="18" font-weight="600">4:3 Video &amp; Reel Placeholder</text>
+  <text x="400" y="392" text-anchor="middle" fill="#a5a29c" font-family="Inter Tight, sans-serif" font-size="14">Replace with your video frame or shoot preview</text>
+</svg>

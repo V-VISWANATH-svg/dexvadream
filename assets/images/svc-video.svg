@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#141414"/>
+  <radialGradient id="vdG" cx="50%" cy="40%" r="55%"><stop offset="0%" stop-color="#e2ac00" stop-opacity="0.2"/><stop offset="100%" stop-color="#141414" stop-opacity="0"/></radialGradient>
+  <rect width="800" height="500" fill="url(#vdG)"/>
+  <!-- Preview Monitor -->
+  <rect x="110" y="54" width="580" height="260" rx="16" fill="#1c1c1c" stroke="rgba(226,172,0,0.4)" stroke-width="2"/>
+  <circle cx="400" cy="184" r="46" fill="rgba(226,172,0,0.16)" stroke="#e2ac00" stroke-width="2.5"/>
+  <polygon points="388,164 422,184 388,204" fill="#e2ac00"/>
+  <!-- Video Editing Timeline -->
+  <rect x="110" y="336" width="580" height="110" rx="12" fill="#1c1c1c" stroke="rgba(255,255,255,0.12)"/>
+  <rect x="134" y="358" width="220" height="24" rx="6" fill="rgba(226,172,0,0.35)" stroke="#e2ac00"/>
+  <rect x="366" y="358" width="190" height="24" rx="6" fill="rgba(250,246,237,0.16)"/>
+  <rect x="184" y="394" width="320" height="24" rx="6" fill="rgba(226,172,0,0.2)"/>
+  <line x1="330" y1="336" x2="330" y2="446" stroke="#faf6ed" stroke-width="2"/>
+</svg>
