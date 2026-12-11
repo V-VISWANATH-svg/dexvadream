@@ -221,7 +221,7 @@ document.addEventListener('DOMContentLoaded', () => {
       ].filter(Boolean).join('\n');
 
       const waUrl = `https://wa.me/916385326300?text=${encodeURIComponent(summaryLines)}`;
-      const mailUrl = `mailto:connect@dexvadream.com?subject=${encodeURIComponent(`Website Enquiry from ${name || 'Visitor'}`)}&body=${encodeURIComponent(summaryLines)}`;
+      const mailUrl = `mailto:contact@dexvadream.com?subject=${encodeURIComponent(`Website Enquiry from ${name || 'Visitor'}`)}&body=${encodeURIComponent(summaryLines)}`;
 
       const prevText = submitBtn ? submitBtn.textContent : '';
       if (submitBtn) {

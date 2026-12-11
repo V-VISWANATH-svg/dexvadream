@@ -71,7 +71,7 @@ if ($fp) {
     fclose($fp);
 }
 
-$to = 'connect@dexvadream.com';
+$to = 'contact@dexvadream.com';
 $subject = 'New Website Enquiry from ' . $name . ($service !== '' ? ' — ' . $service : '');
 $body = implode("\n", [
     "New Lead from Dexva Dream Website",
